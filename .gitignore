@@ -1,0 +1,7 @@
+node_modules/
+dist/
+sliced_u1/
+.DS_Store
+*.log
+.env
+.env.*
